@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Area of Triangle</h1>
+    <form onsubmit="areaOfTriangle(); return false">
+        <label for="height">Height (cm)</label>
+        <input type="number" name="height" id="height" placeholder="Enter height"><br><br>
+
+        <label for="base">Base (cm)</label>
+        <input type="number" name="base" id="base" placeholder="Enter base"><br><br>
+
+        <button type="submit">Calculate Area</button>
+    </form>
+    <div id="result"></div>
+    <script>
+        function areaOfTriangle() {
+            const heightRef = document.getElementById("height");
+            const baseRef = document.getElementById("base");
+
+            const height = heightRef.value;
+            const base = baseRef.value;
+
+            const heightNumber = Number(height);
+            const baseNumber = Number(base);
+
+            let areaOfTriangle = heightNumber * baseNumber / 2;
+            console.log(areaOfTriangle);
+
+            const resultDiv = document.getElementById("result");
+            resultDiv.innerText = `Area of Triangle ${areaOfTriangle}`
+
+
+
+        }
+    </script>
+</body>
+
+</html>
